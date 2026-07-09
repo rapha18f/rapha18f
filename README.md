@@ -19,6 +19,10 @@
 
 ## 📌 Projetos de destaque
 
-- 🎮 Pong para Sega Dreamcast;
-- 🍫 VCSAlpha;
-- ⚖️ Sistema Nupemec;
+- 🎮 **Pong para Sega Dreamcast**
+  - Implementação em C utilizando KallistiOS.
+
+- 🍫 **VSC Alpha**
+  - Sistema de estoque da chocolateria em C++ (privado).
+
+- 🧪 **Testes com KallistiOS**. Exemplos e experimentos da biblioteca para fins didádicos.
