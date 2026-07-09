@@ -1,16 +1,24 @@
-## Hi there 👋
+# Olá! Eu sou Raphael 👋
 
-<!--
-**rapha18f/rapha18f** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Engenharia da Computação na UFPB (Campus Mangabeira)
 
-Here are some ideas to get you started:
+## 💻 Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C/C++;
+  - KallistiOS (Dreamcast);
+- Python;
+  - Pandas;
+  - Django;
+- Git;
+
+## 🎯 Interesses
+
+- Programação envolvendo sistemas embarcados;
+- Desenvolvimento de Jogos;
+- Programação de Baixo Nível;
+
+## 📌 Projetos de destaque
+
+- 🎮 Pong para Sega Dreamcast;
+- 🍫 VCSAlpha;
+- ⚖️ Sistema Nupemec;
