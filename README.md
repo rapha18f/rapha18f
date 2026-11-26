@@ -6,6 +6,7 @@
 
 - C/C++;
   - KallistiOS (Dreamcast);
+  - OpenCV
 - Python;
   - Pandas;
   - Django;
